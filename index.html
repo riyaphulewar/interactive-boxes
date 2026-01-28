@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Boxes</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <!-- HEADER -->
+        <div class="header-text">
+            <h2 class="main-title">YAY! It’s BOGO.</h2>
+            <p class="sub-title">Buy 1 Get 1 Free Today!</p>
+        </div>
+
+        <!-- 1 UNIT BOX -->
+        <div class="unit-box" id="unit1">
+            <div class="unit-main">
+                <div class="unit-left">
+                    <input type="radio" name="unitOption">
+                    <div class="unit-info">
+                        <p class="unit-title">1 Unit</p>
+                        <div class="unit-offer"><span class="offer-tag">10% Off</span></div>
+                        <p class="unit-subtext">Standard Price</p>
+                    </div>
+                </div>
+                <div class="unit-price">
+                    <p class="price-main">$10.00 USD</p>
+                    <p class="price-old">$24.00 USD</p>
+                </div>
+            </div>
+
+            <!-- Hidden dropdown -->
+            <div class="dropdown-section">
+                <div class="dropdown-row">
+                    <span class="row-number">#1</span>
+                    <select class="dropdown"><option>S</option><option>M</option><option>L</option></select>
+                    <select class="dropdown"><option>Colour</option><option>Black</option><option>Blue</option></select>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2 UNIT BOX -->
+        <div class="unit-box big-box" id="unit2">
+            <div class="unit-main">
+                <div class="unit-left">
+                    <input type="radio" name="unitOption">
+                    <div class="unit-info">
+                        <p class="unit-title">2 Unit</p>
+                        <div class="unit-offer"><span class="offer-tag">20% Off</span></div>
+                    </div>
+                </div>
+
+                <div class="unit-price">
+                    <p class="price-main">$18.00 USD</p>
+                    <p class="price-old">$24.00 USD</p>
+                </div>
+            </div>
+
+            <span class="most-popular-tag">MOST POPULAR</span>
+
+            <div class="dropdown-section">
+                <div class="dropdown-row">
+                    <span class="row-number">#1</span>
+                    <select class="dropdown"><option>S</option><option>M</option><option>L</option></select>
+                    <select class="dropdown"><option>Black</option><option>Blue</option><option>Green</option></select>
+                </div>
+
+                <div class="dropdown-row">
+                    <span class="row-number">#2</span>
+                    <select class="dropdown"><option>S</option><option>M</option><option>L</option></select>
+                    <select class="dropdown"><option>Colour</option><option>Black</option><option>Blue</option></select>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3 UNIT BOX -->
+        <div class="unit-box" id="unit3">
+            <div class="unit-main">
+                <div class="unit-left">
+                    <input type="radio" name="unitOption">
+                    <div class="unit-info">
+                        <p class="unit-title">3 Unit</p>
+                        <div class="unit-offer"><span class="offer-tag">30% Off</span></div>
+                    </div>
+                </div>
+
+                <div class="unit-price">
+                    <p class="price-main">$24.00 USD</p>
+                    <p class="price-old">$34.00 USD</p>
+                </div>
+            </div>
+
+            <div class="dropdown-section">
+                <div class="dropdown-row">
+                    <span class="row-number">#1</span>
+                    <select class="dropdown"><option>S</option><option>M</option><option>L</option></select>
+                    <select class="dropdown"><option>Colour</option></select>
+                </div>
+                <div class="dropdown-row">
+                    <span class="row-number">#2</span>
+                    <select class="dropdown"><option>S</option><option>M</option><option>L</option></select>
+                    <select class="dropdown"><option>Colour</option></select>
+                </div>
+                <div class="dropdown-row">
+                    <span class="row-number">#3</span>
+                    <select class="dropdown"><option>S</option><option>M</option><option>L</option></select>
+                    <select class="dropdown"><option>Colour</option></select>
+                </div>
+            </div>
+        </div>
+
+        <!-- SUMMARY -->
+        <div class="summary-row">
+            <p class="free-delivery">Free Delivery</p>
+            <p class="total-text">Total : $18.00 USD</p>
+        </div>
+
+        <!-- ADD TO CART -->
+        <button class="add-cart-btn">Add to Cart</button>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
